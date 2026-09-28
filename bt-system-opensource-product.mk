@@ -47,6 +47,8 @@ PRODUCT_PRODUCT_PROPERTIES += \
     persist.bluetooth.maxconnectedaudiodevices=1
 PRODUCT_PRODUCT_PROPERTIES += \
     bluetooth.gatt.over_bredr.enabled=false
+PRODUCT_PRODUCT_PROPERTIES += \
+    bluetooth.gd.start_timeout=4000
 
 ifneq ($(TARGET_HAS_LOW_RAM), true)
 #PRODUCT_PACKAGES += Xpan
